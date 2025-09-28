@@ -307,6 +307,7 @@ pub enum EndMethod {
 	Game = 2,
 	Resolved = 3,
 	NoContest = 7,
+	SuddenDeath = 9,
 }
 
 /// Player placements.
